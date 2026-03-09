@@ -72,9 +72,6 @@ const connectDB = async () => {
 const allowedOrigins = [
   "https://turnkey.casaexotique.in",
   "http://localhost:5000",
-  "http://localhost:3000",
-  "http://localhost:5002",
-  "http://localhost:5173",
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 
